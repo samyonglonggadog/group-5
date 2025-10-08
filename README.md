@@ -1,7 +1,7 @@
-# Group V – Project Repository
+# Group – Project Repository
 
 ## Overview
-This repository is created for our Lab A activity in **(subject name)**.  
+This repository is created for our Lab A activity in Project Management.  
 It contains our project files, issues, and milestones.
 
 ## Team Members
@@ -12,8 +12,8 @@ It contains our project files, issues, and milestones.
 - Ian – Documentation & Progress Tracker  
 
 ## Project Details
-- Repository Name: `groupv-5`
-- Project Name: `groupv-5-project`
+- Repository Name: `group-5`
+- Project Name: `group-5-project`
 - Milestone: **Sprint 1**
 
 ## Purpose
